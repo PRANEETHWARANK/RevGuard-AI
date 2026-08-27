@@ -169,31 +169,6 @@ $$\mathbf{\text{Net Value Protected}} = \mathbf{\text{Revenue Recovered}} + \mat
 - `RECOVERY_ATTEMPT_COST = ₹50`: Gateway retry processing & SMS/WhatsApp notification delivery overhead.
 - `MANUAL_REVIEW_COST = ₹100`: Operations team time cost per escalated case.
 
----
-
-## 7. Pitching Script & Presentation Guide
-
-### 🎙️ The 60-Second "Elevator Pitch"
-> *"Judges, nearly 15% of all digital payments fail at checkout. Right now, payment recovery systems blindly spam retries on every single failure. But when a transaction fails due to fraud or credential stuffing, retrying it doesn't recover revenue—it creates ₹10,000 chargeback liabilities and compliance penalties.
-> 
-> We built **RevGuard AI**—the first fraud-aware revenue recovery engine for Razorpay. For every failed payment, RevGuard first checks **whether** to recover using dual ML models, decides **how** to recover via diagnosis-driven channels, and enforces **strict dynamic stopping rules** that halt recovery if risk surges.
-> 
-> Across our held-out test batch of nearly ₹10 Lakhs at risk, RevGuard recovered ₹3.74 Lakhs in clean revenue, avoided ₹21,000 in fraud losses with **zero false alarms**, delivering **₹3.72 Lakhs in Net Value Protected** with a complete, immutable audit trail."*
-
----
-
-### 🎭 The 3-Minute Live Stage Demo Flow
-1. **Open Dashboard (`http://localhost:8000`)**:
-   - Point out the 3 Headline Cards: Revenue at Risk (₹962k), Recovered (₹374k), and **Net Value Protected (₹372k)**.
-   - Highlight **100% Precision / 0.00% False Positive Rate**.
-2. **Filterable Table**:
-   - Show `RECOVERED` cases (low-risk bank declines recovered autonomously).
-   - Show `BLOCKED` cases (high-risk fraud transactions blocked with 0 retries).
-3. **The "Wow" Moment (Audit Drawer)**:
-   - Click transaction `txn_DEMO_SURGE_01` to reveal the **Live Audit Timeline**.
-   - Show the step-by-step history: Diagnosis $\rightarrow$ Initial Risk (53.6%) $\rightarrow$ Attempt 1 Fails $\rightarrow$ Attempt 2 Fails $\rightarrow$ Risk recalculated to 60.4% $\rightarrow$ **Stopping Rule Triggered & Escalated to Ops**.
-
----
 
 ## 8. Concrete Walkthrough Example: A Tale of Two Transactions
 

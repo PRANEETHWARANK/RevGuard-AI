@@ -210,7 +210,7 @@ $$\mathbf{\text{Net Value Protected}} = \mathbf{\text{Revenue Recovered}} + \mat
 
 ---
 
-## 9. Judge Q&A Cheat Sheet
+## 9. You may think?
 
 * **Q: How is this different from exponential backoff?**  
   *A: Exponential backoff only controls timing. It still retries stolen cards and fraudsters. RevGuard is risk-aware: it checks whether a retry is safe, recalculates risk dynamically, and stops when fraud signals spike.*
